@@ -1,0 +1,3 @@
+mitmproxy
+pika
+python-dotenv
